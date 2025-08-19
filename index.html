@@ -2,10 +2,23 @@
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<title>t</title>
-	<script type="module" src="./dist/main.js"></script>
+	<title>play videos side by side</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="./main.css">
 </head>
 <body>
-	
+	<div class="container">
+		<div class="video-box">
+			<div class="msg"></div>
+			<video id="video0" class="player" controls ></video>
+			<input id="video-input-0" class="video-input" type="file" accept="video/*">
+		</div>
+		<div class="video-box">
+			<div class="msg"></div>
+			<video id="video1" class="player" controls></video>
+			<input id="video-input-1" class="video-input" type="file" accept="video/*">
+		</div>
+	</div>
+	<script type="module" src="./dist/main.js"></script>
 </body>
 </html>
