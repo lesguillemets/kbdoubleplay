@@ -17,10 +17,6 @@
     // and npm install -D @types/node
     "esModuleInterop": true,
 
-    "noEmit": true, // or `emitDeclarationOnly`
-    "allowImportingTsExtensions": true,
-    "allowArbitraryExtensions": true,
-
     // Other Outputs
     "sourceMap": true,
     "declaration": true,

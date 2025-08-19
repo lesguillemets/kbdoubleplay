@@ -16,12 +16,17 @@ function inputToVideo(n: number) {
 	) as HTMLInputElement;
 	const videoElem = document.getElementById(`video${n}`) as HTMLVideoElement;
 	inputElem.addEventListener("input", (_e) => {
-		if (inputElem !== null && inputElem.files.length === 0) {
-			console.log("Debug: no video is chosen");
-			return;
+		if (inputElem !== null && inputElem.files !== null) {
+			// FIXME: we know it isn't null!
+			const fl = inputElem.files;
+			if (fl.length === 0) {
+				console.log("Debug: no video is chosen");
+				return;
+			}
+			const vf: File = fl[0]!; // TODO: we've checked the length!
+			console.log(`setting ${vf} for ${n}`);
+			videoElem.src = URL.createObjectURL(vf);
 		}
-		const vf: File = inputElem.files[0]!;
-		videoElem.src = URL.createObjectURL(vf);
 	});
 }
 
@@ -48,8 +53,8 @@ function makeSync(v0: HTMLVideoElement, v1: HTMLVideoElement) {
 	});
 }
 
-interface AppState {
-	isPlaying: boolean;
-	isSeeking: boolean;
-}
+// interface AppState {
+// 	isPlaying: boolean;
+// 	isSeeking: boolean;
+// }
 window.addEventListener("load", init);
