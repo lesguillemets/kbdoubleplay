@@ -1,0 +1,24 @@
+{
+  "name": "kbdoubleplay",
+  "version": "0.1.0",
+  "description": "play videos side by side",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lesguillemets/kbdoubleplay.git"
+  },
+  "author": "lesguillemets",
+  "license": "MPL-2.0",
+  "bugs": {
+    "url": "https://github.com/lesguillemets/kbdoubleplay/issues"
+  },
+  "homepage": "https://github.com/lesguillemets/kbdoubleplay#readme",
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0",
+    "typescript": "^5.9.2"
+  }
+}
